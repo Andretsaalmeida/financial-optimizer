@@ -1,0 +1,55 @@
+ # Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE — IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# IDE — VSCode
+.vscode/
+*.code-workspace
+
+# IDE — Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Docker
+docker-compose.override.yml
+
+# H2 — arquivos de banco local
+*.db
+*.mv.db
+*.trace.db
+
+# Chaves e segredos
+*.pem
+*.key
+*.p12
+*.jks
+
+# Spring Boot
+spring-shell.log
