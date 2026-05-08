@@ -36,3 +36,7 @@ app:
 
   external:
     dummyjson-url: https://dummyjson.com
+
+  threads:
+    virtual:
+      enabled: true
