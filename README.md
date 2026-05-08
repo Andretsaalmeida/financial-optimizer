@@ -229,5 +229,5 @@ Complexidade: O(n × W)  onde W = budget / 10 (discretizado em R$10)
 
 1. As regras ativas são recuperadas do banco (`OptimizationRule`)
 2. `RagContextBuilder` monta contexto com: perfil financeiro + itens selecionados + regras
-3. O contexto é enviado ao LLM (GPT-4o-mini) via Spring AI
+3. O contexto é enviado ao LLM (claude-haiku-4.5) via Spring AI
 4. A explicação é persistida em `optimization_results.llm_explanation` (cache — segunda chamada retorna sem chamar LLM)
