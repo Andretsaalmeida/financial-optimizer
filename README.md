@@ -28,8 +28,8 @@
 
 ### 1. Variáveis de ambiente (opcionais no dev)
 ```bash
-# Necessária apenas para os endpoints /api/ai/**
-export OPENAI_API_KEY=sk-...
+# Necessária para os endpoints /api/ai/**
+export SPRING_AI_ANTHROPIC_API_KEY=sua_chave_aqui
 
 # JWT secret (tem default seguro para dev)
 export JWT_SECRET=minha-chave-secreta-aqui
@@ -145,7 +145,7 @@ RESULT_ID="<id do resultado>"
 ```bash
 curl -X POST http://localhost:8080/api/ai/explain/$RESULT_ID \
   -H "Authorization: Bearer $TOKEN"
-# Requer OPENAI_API_KEY configurada
+# Requer SPRING_AI_ANTHROPIC_API_KEY configurada
 ```
 
 ### 8. Q&A financeiro livre
